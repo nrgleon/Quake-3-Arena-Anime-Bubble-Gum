@@ -21,6 +21,7 @@ source - github.com/IgeNiaI/Q-Zandronum
 
 Download Link - Another Custom Modern Quake 3 Arena game builds
 https://konstalker.github.io/en/compilations.html
+https://osp2.q3a.space/ru/compilations.html
 
 Russian Public Servers and community about Quake 3 arena OSP modern engine servers.
 https://defrag.racing/ - Defrag Site
