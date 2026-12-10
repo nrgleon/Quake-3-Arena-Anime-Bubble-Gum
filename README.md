@@ -35,5 +35,3 @@ https://t.me/bloodrun_pts - Quake 3 Champions mod community (bloodrun)
 Russian article about Bloodrun: https://belongplay.ru/bloodrun-quake-3-champions/
 
 You can thank and support the author for developing the assembly Bubble Gum using the Russian bank card https://yoomoney.ru/fundraise/1M39V24AROK.261210
-
-<iframe src="https://yoomoney.ru/quickpay/fundraise/widget?billNumber=1M39V24AROK.261210&" width="500" height="480" frameborder="0" allowtransparency="true" scrolling="no"></iframe>
