@@ -7,9 +7,9 @@ https://www.youtube.com/watch?v=uTvWxZgAbLo
 Video of Gameplay Retro version
 https://www.youtube.com/watch?v=FjLtyzr_POc
 Download Link - Anime Bubble Gum
-https://drive.google.com/file/d/1cj4KPNdjOCMaPkF9CD640RfGLlAFufqp/view?usp=sharing
+https://drive.google.com/file/d/1cj4KPNdjOCMaPkF9CD640RfGLlAFufqp/view?usp=drive_link
 Download Link - Retro Bubble Gum
-https://drive.google.com/file/d/1luMuZYM-GkTejAY_RmWQGnUvfFkkEwbP/view?usp=drive_link
+https://drive.google.com/file/d/1u8oQhTEzh42qvZuf7yQHrZuxVPaSm5tk/view?usp=drive_link
 
 Download Link - Quake 3 Champions mod - bloodrun 2026-03-20 version
 https://disk.yandex.ru/d/g0_jL-McPKpE8A
