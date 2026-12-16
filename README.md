@@ -36,3 +36,19 @@ Russian article about Bloodrun: https://belongplay.ru/bloodrun-quake-3-champions
 
 You can thank and support the author for developing the assembly Bubble Gum using the
 $ Russian bank card $ https://yoomoney.ru/fundraise/1M39V24AROK.261210
+
+or
+
+DONATIONS (optional — crypto wallet)
+
+If you enjoy this build, you can support the author.
+
+This is a crypto wallet (USDT stablecoin on the TON network):
+UQDQwZCPxf29tfeWo7G7LfFLOMitEDuynUi30JjYPQhz7Psj
+
+What you need to know:
+- The address works with any TON wallet: Tonkeeper, Telegram Wallet, MyTonWallet, etc.
+- Send USDT only via the TON network. Sending on another network
+(Ethereum, Tron, BSC) will result in loss of funds.
+- Any amount is appreciated. Donations support further development
+and updates of this project. Thank you!
