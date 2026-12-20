@@ -9,7 +9,7 @@ https://www.youtube.com/watch?v=uTvWxZgAbLo
 Video of Gameplay Retro version
 https://www.youtube.com/watch?v=FjLtyzr_POc
 Download Link - Anime Bubble Gum
-https://drive.google.com/file/d/1cj4KPNdjOCMaPkF9CD640RfGLlAFufqp/view?usp=drive_link
+https://drive.google.com/file/d/14FQMo_ZwnK-KRqzheh9vJTDsISyXRELA/view?usp=drive_link
 Download Link - Retro Bubble Gum
 https://drive.google.com/file/d/1MLvsFNWKXY5zo6iI1oL1Fv_mCLcA01dG/view?usp=drive_link
 
