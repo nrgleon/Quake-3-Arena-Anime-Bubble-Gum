@@ -11,7 +11,7 @@ https://www.youtube.com/watch?v=FjLtyzr_POc
 Download Link - Anime Bubble Gum
 https://drive.google.com/file/d/1cj4KPNdjOCMaPkF9CD640RfGLlAFufqp/view?usp=drive_link
 Download Link - Retro Bubble Gum
-https://drive.google.com/file/d/1u8oQhTEzh42qvZuf7yQHrZuxVPaSm5tk/view?usp=drive_link
+https://drive.google.com/file/d/1MLvsFNWKXY5zo6iI1oL1Fv_mCLcA01dG/view?usp=drive_link
 
 Download Link - Quake 3 Champions mod - bloodrun 2026-03-20 version
 https://disk.yandex.ru/d/g0_jL-McPKpE8A
